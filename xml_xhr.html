@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Tipos de cambio - XML con XMLHttpRequest</title>
+    <link rel="stylesheet" href="css/style.css">
+
+</head>
+<body>
+<fieldset>
+
+    <h1>Consulta el valor de distintas divisas</h1>
+
+    <form id="formCambio">
+        <label for="moneda">Selecciona una moneda:</label>
+        <select id="moneda" name="moneda">
+            <option value="USD">Dólar estadounidense</option>
+            <option value="GBP">Libra esterlina</option>
+            <option value="JPY">Yen japonés</option>
+            <option value="CHF">Franco suizo</option>
+        </select>
+
+        <br><br>
+        <button type="submit">Consultar</button>
+    </form>
+
+    <div id="resultado"></div>
+
+    <script src="js/xml_xhr.js"></script>
+    
+</fieldset>    
+</body>
+</html>

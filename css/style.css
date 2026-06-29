@@ -1,0 +1,29 @@
+/* Body centrado */
+body {
+    display: flex;
+    justify-content: center;  /* centro horizontal */
+    margin-top: 50px;
+}
+
+/* Fieldset */
+fieldset {
+    border-radius: 10px;     /* bordes redondeados */
+    padding: 20px;
+    background-color: #deeebb;
+}
+
+button {
+    padding: 8px 16px;       /* espacio dentro del botón */
+    border: 1px solid #000;  /* borde negro simple */
+    background-color: white; /* fondo gris claro */
+    cursor: pointer;         /* cambia el cursor al pasar por encima */
+}
+
+button:hover{
+    background-color: rgb(105, 136, 105);
+}
+
+#resultado {
+    font-weight: bold; /* texto en negrita */
+}
+
